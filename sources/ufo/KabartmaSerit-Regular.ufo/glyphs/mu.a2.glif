@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mu.a2" format="2">
+  <advance width="817"/>
+  <outline>
+    <contour>
+      <point x="-8" y="-330" type="line"/>
+      <point x="106" y="-330" type="line"/>
+      <point x="80" y="845" type="line"/>
+      <point x="86" y="864" type="line"/>
+      <point x="95" y="874" type="line"/>
+      <point x="111" y="880" type="line"/>
+      <point x="260" y="883" type="line"/>
+      <point x="277" y="879" type="line"/>
+      <point x="291" y="866" type="line"/>
+      <point x="295" y="850" type="line"/>
+      <point x="312" y="132" type="line"/>
+      <point x="319" y="121" type="line"/>
+      <point x="331" y="117" type="line"/>
+      <point x="504" y="120" type="line"/>
+      <point x="513" y="122" type="line"/>
+      <point x="520" y="127" type="line"/>
+      <point x="524" y="134" type="line"/>
+      <point x="526" y="143" type="line"/>
+      <point x="512" y="864" type="line"/>
+      <point x="522" y="881" type="line"/>
+      <point x="540" y="889" type="line"/>
+      <point x="690" y="892" type="line"/>
+      <point x="703" y="890" type="line"/>
+      <point x="715" y="883" type="line"/>
+      <point x="722" y="873" type="line"/>
+      <point x="725" y="859" type="line"/>
+      <point x="743" y="32" type="line"/>
+      <point x="742" y="21" type="line"/>
+      <point x="731" y="4" type="line"/>
+      <point x="713" y="-3" type="line"/>
+      <point x="336" y="-11" type="line"/>
+      <point x="322" y="-17" type="line"/>
+      <point x="316" y="-25" type="line"/>
+      <point x="314" y="-34" type="line"/>
+      <point x="321" y="-330" type="line"/>
+      <point x="825" y="-330" type="line"/>
+      <point x="825" y="1800" type="line"/>
+      <point x="-8" y="1800" type="line"/>
+    </contour>
+  </outline>
+</glyph>

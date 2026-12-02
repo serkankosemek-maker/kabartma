@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ldot.a3" format="2">
+  <advance width="924"/>
+  <outline>
+    <contour>
+      <point x="100" y="1258" type="line"/>
+      <point x="74" y="47" type="line"/>
+      <point x="78" y="30" type="line"/>
+      <point x="91" y="17" type="line"/>
+      <point x="107" y="12" type="line"/>
+      <point x="791" y="-3" type="line"/>
+      <point x="808" y="1" type="line"/>
+      <point x="820" y="11" type="line"/>
+      <point x="826" y="25" type="line"/>
+      <point x="827" y="93" type="line"/>
+      <point x="821" y="112" type="line"/>
+      <point x="813" y="119" type="line"/>
+      <point x="804" y="124" type="line"/>
+      <point x="313" y="136" type="line"/>
+      <point x="302" y="139" type="line"/>
+      <point x="294" y="148" type="line"/>
+      <point x="291" y="158" type="line"/>
+      <point x="315" y="1260" type="line"/>
+      <point x="311" y="1271" type="line"/>
+      <point x="305" y="1279" type="line"/>
+      <point x="288" y="1288" type="line"/>
+      <point x="135" y="1292" type="line"/>
+      <point x="121" y="1289" type="line"/>
+      <point x="110" y="1282" type="line"/>
+      <point x="103" y="1271" type="line"/>
+    </contour>
+    <contour>
+      <point x="625" y="675" type="line"/>
+      <point x="625" y="744" type="line"/>
+      <point x="617" y="759" type="line"/>
+      <point x="604" y="768" type="line"/>
+      <point x="593" y="770" type="line"/>
+      <point x="442" y="773" type="line"/>
+      <point x="424" y="765" type="line"/>
+      <point x="413" y="750" type="line"/>
+      <point x="411" y="739" type="line"/>
+      <point x="411" y="673" type="line"/>
+      <point x="419" y="656" type="line"/>
+      <point x="433" y="647" type="line"/>
+      <point x="444" y="645" type="line"/>
+      <point x="597" y="642" type="line"/>
+      <point x="607" y="646" type="line"/>
+      <point x="617" y="653" type="line"/>
+      <point x="622" y="663" type="line"/>
+    </contour>
+  </outline>
+</glyph>

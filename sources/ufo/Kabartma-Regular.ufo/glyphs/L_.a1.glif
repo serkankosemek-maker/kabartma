@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="L.a1" format="2">
+  <advance width="924"/>
+  <outline>
+    <contour>
+      <point x="64" y="1271" type="line"/>
+      <point x="106" y="61" type="line"/>
+      <point x="111" y="44" type="line"/>
+      <point x="124" y="31" type="line"/>
+      <point x="141" y="28" type="line"/>
+      <point x="825" y="51" type="line"/>
+      <point x="842" y="56" type="line"/>
+      <point x="853" y="67" type="line"/>
+      <point x="858" y="80" type="line"/>
+      <point x="856" y="149" type="line"/>
+      <point x="848" y="167" type="line"/>
+      <point x="840" y="174" type="line"/>
+      <point x="830" y="178" type="line"/>
+      <point x="339" y="162" type="line"/>
+      <point x="329" y="165" type="line"/>
+      <point x="320" y="173" type="line"/>
+      <point x="317" y="184" type="line"/>
+      <point x="278" y="1285" type="line"/>
+      <point x="268" y="1302" type="line"/>
+      <point x="260" y="1308" type="line"/>
+      <point x="249" y="1311" type="line"/>
+      <point x="96" y="1307" type="line"/>
+      <point x="83" y="1303" type="line"/>
+      <point x="72" y="1296" type="line"/>
+      <point x="66" y="1284" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,5 @@
+sources:
+  - ufo/Kabartma-Regular.ufo
+  - ufo/KabartmaSerit-Regular.ufo
+buildVariable: false
+buildOTF: false
